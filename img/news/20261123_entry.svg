@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- 募集：衣装のラックと、メイク道具（出演・ボランティアを待っている） -->
+  <rect width="800" height="600" fill="#f5f5f7"/>
+  <polygon points="700,0 724,0 504,600 480,600" fill="#e5006e" opacity=".07"/>
+  <!-- 床 -->
+  <rect y="510" width="800" height="90" fill="#ebebef"/>
+  <!-- ハンガーラック -->
+  <g stroke="#b48f4c" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M300 150 H730"/>
+    <path d="M310 150 V500"/>
+    <path d="M720 150 V500"/>
+    <path d="M280 500 H340 M690 500 H750"/>
+  </g>
+  <g fill="#4a4245"><circle cx="286" cy="512" r="9"/><circle cx="334" cy="512" r="9"/><circle cx="696" cy="512" r="9"/><circle cx="744" cy="512" r="9"/></g>
+
+  <!-- 1着目：白いシャツジャケット -->
+  <g>
+    <path d="M384 150 q0 -18 14 -18" fill="none" stroke="#1f1a1c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M384 168 L340 186 L346 196 L384 180 L422 196 L428 186 Z" fill="#1f1a1c"/>
+    <path d="M350 192 L384 182 L418 192 L438 330 L414 336 L414 420 L354 420 L354 336 L330 330 Z" fill="#fff" stroke="#1f1a1c" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M384 184 L372 230 L384 246 L396 230 Z" fill="#e5006e"/>
+    <path d="M384 246 V418" stroke="#1f1a1c" stroke-width="2"/>
+    <g fill="#1f1a1c"><circle cx="390" cy="280" r="3"/><circle cx="390" cy="320" r="3"/><circle cx="390" cy="360" r="3"/></g>
+  </g>
+
+  <!-- 2着目：ピンクのワンピース（主役） -->
+  <g>
+    <path d="M520 150 q0 -18 14 -18" fill="none" stroke="#1f1a1c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M520 168 L474 188 L480 198 L520 182 L560 198 L566 188 Z" fill="#1f1a1c"/>
+    <path d="M488 194 Q520 214 552 194 L562 268 Q540 280 520 280 Q500 280 478 268 Z" fill="#e5006e"/>
+    <path d="M478 268 Q520 290 562 268 L612 470 Q520 494 428 470 Z" fill="#e5006e"/>
+    <path d="M478 268 Q520 290 562 268" fill="none" stroke="#b48f4c" stroke-width="6"/>
+    <path d="M500 300 L470 466 M540 300 L570 466" stroke="#c2005d" stroke-width="3" fill="none" opacity=".7"/>
+    <path d="M488 194 Q520 214 552 194" fill="none" stroke="#c2005d" stroke-width="3"/>
+  </g>
+
+  <!-- 3着目：生成りのカーディガン -->
+  <g>
+    <path d="M648 150 q0 -18 14 -18" fill="none" stroke="#1f1a1c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M648 168 L606 186 L612 196 L648 180 L684 196 L690 186 Z" fill="#1f1a1c"/>
+    <path d="M614 192 L648 182 L682 192 L700 360 L676 364 L676 400 L620 400 L620 364 L596 360 Z" fill="#efe3cc" stroke="#8f6f34" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M648 184 L640 400 M656 184 L656 400" stroke="#8f6f34" stroke-width="2"/>
+    <path d="M620 384 H676" stroke="#8f6f34" stroke-width="2" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- 手前：メイク道具のトレー -->
+  <rect x="88" y="456" width="248" height="60" rx="10" fill="#fff" stroke="#e5e5ea" stroke-width="2"/>
+  <!-- 口紅 -->
+  <g>
+    <rect x="118" y="400" width="34" height="60" rx="4" fill="#1f1a1c"/>
+    <rect x="122" y="384" width="26" height="22" fill="#b48f4c"/>
+    <path d="M124 384 L124 352 L146 340 L146 384 Z" fill="#e5006e"/>
+  </g>
+  <!-- ブラシ -->
+  <g transform="rotate(-14 210 430)">
+    <rect x="200" y="380" width="16" height="80" rx="8" fill="#1f1a1c"/>
+    <rect x="198" y="360" width="20" height="24" fill="#b48f4c"/>
+    <path d="M196 362 Q208 300 220 362 Z" fill="#f19ec4"/>
+  </g>
+  <!-- コンパクト -->
+  <g>
+    <circle cx="290" cy="440" r="32" fill="#e5006e"/>
+    <circle cx="290" cy="440" r="22" fill="#fbe9f1"/>
+    <circle cx="282" cy="432" r="6" fill="#fff" opacity=".9"/>
+  </g>
+  <!-- きらめき -->
+  <g fill="#b48f4c">
+    <path d="M760 80 l6 18 l18 6 l-18 6 l-6 18 l-6 -18 l-18 -6 l18 -6 Z"/>
+    <path d="M220 250 l4 12 l12 4 l-12 4 l-4 12 l-4 -12 l-12 -4 l12 -4 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- お知らせ：公式サイトの公開（パソコンとスマホに映るサイト） -->
+  <rect width="800" height="600" fill="#fff"/>
+  <polygon points="716,0 728,0 508,600 496,600" fill="#b48f4c" opacity=".35"/>
+  <polygon points="742,0 770,0 550,600 522,600" fill="#e5006e" opacity=".1"/>
+
+  <!-- パソコンの画面（ブラウザ） -->
+  <g>
+    <rect x="150" y="190" width="420" height="290" rx="10" fill="#fff" stroke="#1f1a1c" stroke-width="4"/>
+    <path d="M150 226 H570" stroke="#1f1a1c" stroke-width="3"/>
+    <g fill="#e5e5ea"><circle cx="174" cy="208" r="6"/><circle cx="194" cy="208" r="6"/><circle cx="214" cy="208" r="6"/></g>
+    <rect x="240" y="200" width="200" height="16" rx="8" fill="#f5f5f7"/>
+    <!-- サイトの中身 -->
+    <text x="176" y="264" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-weight="900" font-size="24" fill="#1f1a1c">くら<tspan fill="#e5006e">コレ</tspan></text>
+    <rect x="452" y="248" width="92" height="22" rx="11" fill="#e5006e"/>
+    <rect x="176" y="286" width="368" height="120" rx="4" fill="#fbe9f1"/>
+    <polygon points="470,286 490,286 450,406 430,406" fill="#e5006e"/>
+    <polygon points="500,286 508,286 468,406 460,406" fill="#e5006e" opacity=".4"/>
+    <rect x="196" y="316" width="170" height="16" rx="3" fill="#1f1a1c"/>
+    <rect x="196" y="342" width="130" height="16" rx="3" fill="#1f1a1c"/>
+    <rect x="196" y="374" width="90" height="12" rx="6" fill="#e5006e"/>
+    <g fill="#e5e5ea"><rect x="176" y="422" width="110" height="40" rx="3"/><rect x="305" y="422" width="110" height="40" rx="3"/><rect x="434" y="422" width="110" height="40" rx="3"/></g>
+    <!-- 台 -->
+    <path d="M120 480 H600 L586 500 H134 Z" fill="#1f1a1c"/>
+  </g>
+
+  <!-- スマホ -->
+  <g>
+    <rect x="530" y="230" width="150" height="290" rx="22" fill="#1f1a1c"/>
+    <rect x="540" y="252" width="130" height="250" rx="10" fill="#fff"/>
+    <rect x="585" y="238" width="40" height="6" rx="3" fill="#4a4245"/>
+    <text x="552" y="282" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-weight="900" font-size="18" fill="#1f1a1c">くら<tspan fill="#e5006e">コレ</tspan></text>
+    <rect x="552" y="296" width="106" height="96" rx="4" fill="#fbe9f1"/>
+    <polygon points="622,296 636,296 606,392 592,392" fill="#e5006e"/>
+    <rect x="552" y="404" width="96" height="10" rx="3" fill="#1f1a1c"/>
+    <rect x="552" y="422" width="74" height="10" rx="3" fill="#1f1a1c"/>
+    <rect x="552" y="452" width="106" height="28" rx="14" fill="#e5006e"/>
+  </g>
+
+  <!-- 公開のきらめき -->
+  <g fill="#e5006e">
+    <path d="M700 170 l8 24 l24 8 l-24 8 l-8 24 l-8 -24 l-24 -8 l24 -8 Z"/>
+  </g>
+  <g fill="#b48f4c">
+    <path d="M512 130 l5 15 l15 5 l-15 5 l-5 15 l-5 -15 l-15 -5 l15 -5 Z"/>
+    <path d="M740 300 l4 12 l12 4 l-12 4 l-4 12 l-4 -12 l-12 -4 l12 -4 Z"/>
+  </g>
+  <g stroke="#e5006e" stroke-width="5" stroke-linecap="round">
+    <path d="M640 168 L630 140"/><path d="M664 182 L684 160"/><path d="M612 176 L590 158"/>
+  </g>
+</svg>
