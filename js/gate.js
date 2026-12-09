@@ -5,8 +5,8 @@
 =================================================================== */
 (function () {
   "use strict";
-  var PW = "kurakore";
-  var KEY = "kuracolle_gate_v2";
+  var PW = "1111";
+  var KEY = "kuracolle_gate_v3";
   var authed = false;
   // 全角・大文字・前後の空白のちがいは同じとみなす（スマホの自動大文字・日本語入力対策）
   function normalize(v) {
