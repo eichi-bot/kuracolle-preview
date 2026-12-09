@@ -11,7 +11,7 @@ window.KURACOLLE_NEWS = [
     date: "2026-11-23", tag: "開催", img: "img/news/20261123_event.svg",
     title: "第1回の開催が決まりました",
     lead: "2027年3月14日（日）、名古屋インターナショナルレジェンドホールで開かれる「FUKUSHI FES 2027」のステージで、くらコレの第1回を開催します。",
-    href: "#outline",
+    href: "event.html",
   },
   {
     date: "2026-11-23", tag: "募集", img: "img/news/20261123_entry.svg",
@@ -23,6 +23,6 @@ window.KURACOLLE_NEWS = [
     date: "2026-11-23", tag: "お知らせ", img: "img/news/20261123_info.svg",
     title: "くらコレの公式サイトを公開しました",
     lead: "「暮らし × おしゃれ × 介護」をテーマにした、新しいライフスタイル発信企画「くらコレ」の公式サイトです。",
-    href: "collection.html",
+    href: "about.html",
   },
 ];
