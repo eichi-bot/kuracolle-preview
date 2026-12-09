@@ -1199,3 +1199,10 @@ h1, h2, h3, .btn, button, .sec-title, .page-title, .hero-catch { font-feature-se
   .sticky-cta { display: flex; align-items: center; gap: 16px; }
   .sticky-cta .btn { flex: 1; width: auto; }
 }
+
+/* 100人テストを受けた補足（2026-12-09） */
+.top-intro-note { margin: -8px 0 24px; font-size: 16px; color: var(--ink-2); }
+.cform-note { margin-top: 16px; font-size: 14px; color: var(--ink-2); }
+.past-caption { margin-top: 8px; font-size: 14px; color: var(--ink-3); }
+.hero-actions { flex-wrap: wrap; }
+.top-intro-quote .pink { white-space: nowrap; }
