@@ -1185,3 +1185,17 @@ h1, h2, h3, .btn, button, .sec-title, .page-title, .hero-catch { font-feature-se
   body { font-size: 16px; }
   .wrap { width: calc(100% - 32px); }
 }
+
+/* 開催まで あと○日（ヘッダー右上・スマホの固定ボタンの横） */
+.cd-mini { display: grid; justify-items: center; flex: none; line-height: 1.2; color: var(--ink); }
+.cd-mini[hidden] { display: none; }
+.cd-mini-l { font-size: 14px; font-weight: 700; color: var(--ink-2); }
+.cd-mini-n { font-size: 14px; font-weight: 700; white-space: nowrap; }
+.cd-mini b { font-family: var(--en); font-style: italic; font-weight: 800; font-size: 24px; color: var(--pink); margin: 0 4px; }
+.site-header .cd-mini { margin-right: 16px; }
+/* ヘッダーに入りきらない幅では出さない（メニューと申込ボタンを優先） */
+@media (max-width: 1439px) { .site-header .cd-mini { display: none; } }
+@media (max-width: 960px) {
+  .sticky-cta { display: flex; align-items: center; gap: 16px; }
+  .sticky-cta .btn { flex: 1; width: auto; }
+}
