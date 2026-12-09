@@ -1154,3 +1154,20 @@ main:focus { outline: none; }
 .optin { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
 .optin legend { font-size: 14px; color: var(--ink-2); }
 .optin .optin-label { margin-top: 0; }
+
+/* ディレクターが手がけたこれまでのステージ（実績ページ・別企画の紹介） */
+.past { background: var(--paper-2); }
+.past-photos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.past-photo { margin: 0; overflow: hidden; border-radius: 4px; aspect-ratio: 4 / 3; }
+.past-photo img { width: 100%; height: 100%; object-fit: cover; }
+.past-photo-main img { object-position: 50% 30%; }
+.past-voices { list-style: none; margin-top: clamp(40px, 5vw, 64px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px 48px; }
+.past-voice { padding-left: 22px; border-left: 2px solid var(--pink); }
+.past-voice blockquote p { font-size: 16px; line-height: 2; color: var(--ink); }
+.past-voice-lead { grid-column: 1 / -1; }
+.past-voice-lead blockquote p { font-weight: 900; font-size: clamp(18px, 1.8vw, 22px); line-height: 1.9; letter-spacing: .04em; word-break: auto-phrase; }
+.past-who { margin-top: 10px; font-size: 13px; color: var(--ink-3); }
+@media (max-width: 760px) {
+  .past-photos, .past-voices { grid-template-columns: minmax(0, 1fr); }
+  .past-photo { aspect-ratio: 3 / 2; }
+}
