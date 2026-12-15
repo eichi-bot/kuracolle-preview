@@ -1206,3 +1206,36 @@ h1, h2, h3, .btn, button, .sec-title, .page-title, .hero-catch { font-feature-se
 .past-caption { margin-top: 8px; font-size: 14px; color: var(--ink-3); }
 .hero-actions { flex-wrap: wrap; }
 .top-intro-quote .pink { white-space: nowrap; }
+
+/* ---------- 2026-12-15 先方の修正（PDF）を反映 ---------- */
+/* 届けたいこと：5項目（学生にを追加）。PC＝5列／1180px以下＝3列／960px以下＝2列／600px以下＝1列 */
+.aims { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 1180px) {
+  .aims { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .aims li, .aims li + li { padding-left: 24px; border-right: 1px solid var(--line); border-top: 0; }
+  .aims li:nth-child(3n) { border-right: 0; }
+  .aims li:nth-child(3n+1) { padding-left: 0; }
+  .aims li:nth-child(n+4) { border-top: 1px solid var(--line); }
+  .aims li:last-child { border-right: 0; }
+}
+@media (max-width: 960px) {
+  .aims { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .aims li:nth-child(n) { padding-left: 24px; border-right: 1px solid var(--line); border-top: 0; }
+  .aims li:nth-child(2n) { border-right: 0; }
+  .aims li:nth-child(2n+1) { padding-left: 0; }
+  .aims li:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .aims li:last-child { border-right: 0; }
+}
+@media (max-width: 600px) {
+  .aims { grid-template-columns: minmax(0, 1fr); }
+  .aims li:nth-child(n) { padding: 24px 0 16px; border-right: 0; border-top: 1px solid var(--line); }
+  .aims li:first-child { border-top: 0; }
+}
+/* Concept：3つの言葉の下のひと言と、企画内容へのリンク */
+.trio-note { margin-top: clamp(32px, 4vw, 48px); text-align: center; font-weight: 700; font-size: 18px; line-height: 1.9; }
+.trio-more { margin-top: 16px; text-align: center; }
+/* 5つのテーマの帯の見出し */
+.keywords-head { margin-bottom: clamp(24px, 3vw, 40px); }
+.keywords-title { margin-top: 8px; font-weight: 900; font-size: clamp(22px, 2.4vw, 28px); letter-spacing: .06em; }
+/* 企画内容：ファッション×ひと×発信 */
+.elements .trio { margin-top: clamp(32px, 4vw, 48px); }
