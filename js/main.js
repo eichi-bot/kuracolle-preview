@@ -1,6 +1,17 @@
 (function () {
   "use strict";
 
+  /* ---------- アクセス計測（Googleアナリティクス）：data/config.js の gaId が入っているときだけ ---------- */
+  var GA_ID = (window.KURACOLLE_CONFIG || {}).gaId || "";
+  if (/^G-[A-Z0-9]+$/.test(GA_ID)) {
+    var ga = document.createElement("script");
+    ga.async = true; ga.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(ga);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date()); window.gtag("config", GA_ID);
+  }
+
   /* ---------- オープニング ---------- */
   var root = document.documentElement;
   var opening = document.querySelector(".opening");
