@@ -920,7 +920,11 @@ h1, h2, h3, .hero-catch, .page-title, .contact-title, .story-quote p { word-brea
 .director-role { font-family: var(--en); font-style: italic; font-weight: 800; color: var(--pink); letter-spacing: .06em; font-size: 16px; }
 .director-name { margin: 8px 0 16px; font-weight: 900; font-size: clamp(28px, 3vw, 38px); letter-spacing: .1em; }
 .director-name small { display: block; font-size: 14px; font-weight: 700; color: var(--ink-2); letter-spacing: .04em; }
-.director-body > p:last-child { font-size: 16px; line-height: 2; }
+.director-body > p:last-of-type { font-size: 16px; line-height: 2; }
+.director-role span { display: block; margin-top: 2px; font-family: var(--jp); font-style: normal; font-weight: 700; font-size: 13px; letter-spacing: .08em; color: var(--ink-2); } /* 2026-12-17 Evangelist */
+.director-note { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.director-note-title { font-weight: 900; font-size: 16px; color: var(--pink-deep); letter-spacing: .04em; }
+.director-note p:last-child { margin-top: 8px; font-size: 15px; line-height: 1.9; color: var(--ink-2); }
 
 /* 第1回のページ */
 .event-inner { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 64px; align-items: start; }
