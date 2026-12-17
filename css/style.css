@@ -112,7 +112,7 @@ em, i { font-style: normal; }
   position: absolute; inset: 0 0 0 38%;
 }
 .hero-visual .runway, .hero-visual img { width: 100%; height: 100%; object-fit: cover; }
-.hero-visual .hero-photo { object-position: 60% 30%; }
+.hero-visual .hero-photo { object-position: 100% 30%; } /* 2026-12-17 横長の写真：右のおふたりの顔が切れない位置 */
 .hero-visual::before { /* 左側をやわらかく生成りに溶かす */
   content: ""; position: absolute; inset: 0; z-index: 1;
   background: linear-gradient(90deg, var(--paper) 0%, rgba(255,255,255,.85) 14%, rgba(255,255,255,0) 42%);
