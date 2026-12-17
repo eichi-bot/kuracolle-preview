@@ -115,7 +115,7 @@ em, i { font-style: normal; }
 .hero-visual .hero-photo { object-position: 100% 30%; } /* 2026-12-17 横長の写真：右のおふたりの顔が切れない位置 */
 .hero-visual::before { /* 左側をやわらかく生成りに溶かす */
   content: ""; position: absolute; inset: 0; z-index: 1;
-  background: linear-gradient(90deg, var(--paper) 0%, rgba(255,255,255,.85) 14%, rgba(255,255,255,0) 42%);
+  background: linear-gradient(90deg, var(--paper) 0%, rgba(255,255,255,.85) 10%, rgba(255,255,255,0) 28%); /* 2026-12-17 女性の顔にかからないよう短く */
 }
 .hero-vertical {
   position: absolute; z-index: 2; right: clamp(20px, 3vw, 44px); top: 50%;
@@ -145,7 +145,7 @@ em, i { font-style: normal; }
 .hero-actions { display: flex; align-items: center; gap: 32px; margin-top: 32px; flex-wrap: wrap; }
 
 .hero-seal {
-  position: absolute; z-index: 3; right: clamp(70px, 9vw, 130px); top: 48px;
+  position: absolute; z-index: 3; right: clamp(70px, 9vw, 130px); bottom: 40px; /* 2026-12-17 顔にかからないよう右下へ */
   width: 132px; height: 132px; border-radius: 50%;
   display: grid; place-content: center; text-align: center;
   background: var(--white); color: var(--ink);
@@ -372,7 +372,7 @@ em, i { font-style: normal; }
   .hero-visual::before { background: linear-gradient(0deg, var(--paper) 0%, rgba(255,255,255,0) 40%); }
   .hero-vertical { display: none; }
   .hero-copy { padding: 8px 24px 64px; margin-top: -24px; }
-  .hero-seal { top: 20px; right: 20px; width: 104px; height: 104px; }
+  .hero-seal { top: calc(max(52vw, 260px) - 124px); bottom: auto; right: 20px; width: 104px; height: 104px; } /* 写真の右下（顔にかからない） */
   .seal-no { font-size: 32px; }
 
   .story-body { grid-template-columns: minmax(0, 1fr); }
