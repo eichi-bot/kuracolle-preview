@@ -24,7 +24,7 @@
   if (location.search.indexOf("show-draft") > -1) document.documentElement.classList.add("show-draft");
 </script>
 <script src="js/gate.js?v=d9ae6925"></script>
-<link rel="stylesheet" href="css/style.css?v=20261218a">
+<link rel="stylesheet" href="css/style.css?v=20261222a">
 <style>
 .mock-note{background:#1f1a1c;color:#fff;font-size:14px;text-align:center;padding:8px 16px}
 .cos-pic{display:block;overflow:hidden;background:#f0eded}.cos-pic svg{width:100%;height:100%}
@@ -88,7 +88,7 @@
 @media (max-width:600px){.cos-group{margin-top:64px}}
 </style>
 </head>
-<body><p class="mock-note"><span style="display:inline-block">ページの見本です。</span><span style="display:inline-block">サイズ・借り方は確認中です</span></p>
+<body><p class="mock-note"><span style="display:inline-block">ページの見本です。</span><span style="display:inline-block">サイズは確認中です</span></p>
 
 <a class="skip-link" href="#main">本文へ移動</a>
 <header class="site-header" id="top">
@@ -135,7 +135,7 @@
     <p class="crumb"><a href="index.html">くらコレ</a><span>／</span>貸し出し衣装</p>
     <p class="sec-en">Costume</p>
     <h1 class="page-title">ときめく一着を、<br>ふたりで選ぶ。</h1>
-    <p class="page-lead">くらコレのステージで着られる衣装です。出演される方にお貸しします。お手持ちの服と組み合わせて、その人らしい装いに。</p>
+    <p class="page-lead">くらコレのステージで着られる衣装です。出演される方に、無料でお貸しします。お手持ちの服でも、貸し出し衣装でも大丈夫。ご本人が着たいと思う一着を選んでください。</p>
   </div>
   <div class="cos-hero-photo"><img src="img/costume/rack.jpg" alt="ラックに並んだ貸し出し衣装" loading="lazy" width="720" height="960"></div>
 </section>
@@ -239,7 +239,7 @@
     <div class="cos-flow-in"><figure class="cos-pic cos-duo"><img src="img/costume/wear-5.jpg" alt="衣装を着たふたり" loading="lazy" width="720" height="960"></figure><ol class="cos-steps">
       <li><b>えらぶ</b><p>着てみたい衣装の番号を、くらコレ事務局へお知らせください。</p></li>
       <li><b>合わせる</b><p>ご本人と一緒に試着して、サイズや丈を確かめます。</p></li>
-      <li><b>ステージで着る</b><p>本番のあとに、会場でお返しください。</p></li>
+      <li><b>ステージで着る</b><p>本番のあとに、会場でお返しください。お洗濯・クリーニングは事務局で行いますので、そのままで大丈夫です。</p></li>
     </ol></div>
   </div>
 </section>
@@ -283,8 +283,8 @@
   <a class="btn btn-fill" href="entry.html">出演・参加を申し込む</a>
 </div>
 
-<script src="data/config.js?v=20261218a"></script>
-<script src="js/main.js?v=20261218a"></script>
+<script src="data/config.js?v=20261222a"></script>
+<script src="js/main.js?v=20261222a"></script>
 <script>document.querySelectorAll('[data-cos]').forEach(function(b){b.addEventListener('click',function(){var n=b.dataset.cos;
 document.querySelectorAll('[data-cos]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
 document.querySelectorAll('[data-detail]').forEach(function(d){d.hidden=d.dataset.detail!==n});

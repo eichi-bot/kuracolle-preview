@@ -709,7 +709,7 @@ h1, h2, h3, .hero-catch, .page-title, .contact-title, .story-quote p { word-brea
 .cform .cform-extra > fieldset.cfield:first-child { margin-top: 0; }
 .cform-type + .cfield { margin-top: 32px; }
 /* 会場名などを言葉の途中で折り返さない */
-.entry-event dd, .outline-list dd, .join-facts dd { word-break: auto-phrase; }
+.entry-event dd, .outline-list dd, .join-facts dd, .entry-flow li { word-break: auto-phrase; }
 /* ヘッダーの文字を折り返さない。幅が足りない画面ではメニューを早めにしまう */
 .brand-mark, .brand-sub, .gnav a, .btn { white-space: nowrap; }
 .header-inner { gap: 24px; }
