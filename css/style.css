@@ -1265,3 +1265,11 @@ h1, h2, h3, .btn, button, .sec-title, .page-title, .hero-catch { font-feature-se
   .ev-inner { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .ev-photo { max-width: 440px; }
 }
+
+/* ---------- ロゴ（2026-12-24 第3案に決定・画像は 20_work/20261224_ロゴ/make_final3.py） ---------- */
+.brand { flex-shrink: 0; }
+.brand-logo { display: block; height: 38px; width: auto; max-width: none; flex-shrink: 0; }
+@media (min-width: 901px) { .header-inner { gap: 20px; } .gnav { gap: 20px; } } /* ロゴが横に長いぶん、メニューの間をつめる */
+@media (min-width: 1181px) and (max-width: 1280px) { .brand-logo { height: 30px; } } /* メニューが並ぶ幅のうち狭いところ */
+@media (max-width: 900px) { .brand-logo { height: 34px; } }
+.footer-logo img { display: block; width: 360px; max-width: 100%; height: auto; }
